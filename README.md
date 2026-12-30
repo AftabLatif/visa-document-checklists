@@ -1,6 +1,6 @@
 # Visa Document Checklists
 
-Country visa document checklists for Pakistani travellers by [SA Travel](https://aftablatif.cv). Open `index.html` for the formatted checklist page.
+Country visa document checklists for Pakistani travellers by [SA Travel & Visa Consultancy](https://aftablatif.cv). Open `index.html` for the formatted checklist page.
 
 > General preparation lists only. Always use the official embassy, government or visa centre checklist for your exact visa type before applying, as requirements change.
 
@@ -16,9 +16,9 @@ Country visa document checklists for Pakistani travellers by [SA Travel](https:/
 
 ## Privacy
 
-Do not share passport numbers on public pages. Send documents only through official channels, or directly to SA Travel after confirming the contact.
+Do not share passport numbers on public pages. Send documents only through official channels, or directly to SA Travel & Visa Consultancy after confirming the contact.
 
-## Contact SA Travel
+## Contact SA Travel & Visa Consultancy
 
 - Website: https://aftablatif.cv
 - WhatsApp: [+92 321 8084550](https://wa.me/923218084550)
